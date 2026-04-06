@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DarkSide - Услуги</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="logo">
+                <img src="logo2.PNG" alt="DarkSide" class="logo__img">
+            </a>
+            <button class="burger" id="burgerBtn" aria-label="Меню">
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+            </button>
+            <nav class="nav" id="navMenu">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Главная</a></li>
+                    <li><a href="services.html" class="nav__link active">Услуги</a></li>
+                    <li><a href="portfolio.html" class="nav__link">Портфолио</a></li>
+                    <li><a href="about.html" class="nav__link">О нас</a></li>
+                </ul>
+                <div class="social-icons">
+                    <a href="https://t.me/kakoi_nickname" target="_blank"><i class="fab fa-telegram"></i></a>
+                    <a href="mailto:vasilijakovchuk440@gmail.com"><i class="fas fa-envelope"></i></a>
+                    <a href="tel:+79041527874"><i class="fas fa-phone-alt"></i></a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="services-hero">
+        <div class="container">
+            <h1>Наши услуги</h1>
+            <p>Профессиональный детейлинг по доступным ценам</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="services-grid">
+            <!-- 1. Химчистка салона -->
+            <div class="service-card">
+                <div class="service-card__content">
+                    <i class="fas fa-couch"></i>
+                    <h3>Химчистка салона</h3>
+                    <div class="price">от 5 000 ₽</div>
+                    <p>Полная глубокая очистка всех элементов интерьера. Удаляем пятна, запахи и пыль. Используем гипоаллергенную химию Koch Chemie.</p>
+                    <ul style="color:#aaa; margin-bottom:20px; list-style:inside;">
+                        <li>Пол / Потолок</li>
+                        <li>Сиденья (кожа/текстиль)</li>
+                        <li>Пластик и багажник</li>
+                    </ul>
+                </div>
+                <div class="service-card__footer">
+                    <div class="comparison">
+                        <div>
+                            <img src="химчистка_салона_до.jpg" alt="До">
+                            <span>До</span>
+                        </div>
+                        <div>
+                            <img src="химчистка_салона_после.jpg" alt="После">
+                            <span>После</span>
+                        </div>
+                    </div>
+                    <a href="tel:+79041527874" class="btn btn--primary">Записаться</a>
+                </div>
+            </div>
+
+            <!-- 2. Полировка фар -->
+            <div class="service-card">
+                <div class="service-card__content">
+                    <i class="fas fa-lightbulb"></i>
+                    <h3>Полировка фар</h3>
+                    <div class="price">от 2 500 ₽</div>
+                    <p>Восстановление прозрачности фар, удаление царапин и помутнений. Повышает светопропускание и улучшает внешний вид. Наносится защитный лак.</p>
+                </div>
+                <div class="service-card__footer">
+                    <div class="comparison">
+                        <div>
+                            <img src="полировка_фары_до.jpg" alt="До">
+                            <span>До</span>
+                        </div>
+                        <div>
+                            <img src="полировка_фары_после.jpg" alt="После">
+                            <span>После</span>
+                        </div>
+                    </div>
+                    <a href="tel:+79041527874" class="btn btn--primary">Записаться</a>
+                </div>
+            </div>
+
+            <!-- 3. Полировка стекла -->
+            <div class="service-card">
+                <div class="service-card__content">
+                    <i class="fas fa-eye"></i>
+                    <h3>Полировка стекла</h3>
+                    <div class="price">от 3 000 ₽</div>
+                    <p>Удаление царапин, потёртостей и мелких сколов с ветрового и боковых стёкол. Восстанавливает прозрачность и убирает блики.</p>
+                </div>
+                <div class="service-card__footer">
+                    <div class="comparison">
+                        <div>
+                            <img src="полировка_стекла_до.png" alt="До" onerror="this.src='https://via.placeholder.com/300x200?text=Фото+до'">
+                            <span>До</span>
+                        </div>
+                        <div>
+                            <img src="полировка_стекла_после.png" alt="После" onerror="this.src='https://via.placeholder.com/300x200?text=Фото+после'">
+                            <span>После</span>
+                        </div>
+                    </div>
+                    <a href="tel:+79041527874" class="btn btn--primary">Записаться</a>
+                </div>
+            </div>
+
+            <!-- 4. Полировка кузова -->
+            <div class="service-card">
+                <div class="service-card__content">
+                    <i class="fas fa-car"></i>
+                    <h3>Полировка кузова</h3>
+                    <div class="price">от 8 000 ₽</div>
+                     <p>Восстановление лакокрасочного покрытия, удаление царапин, голограмм. Финишная полировка + керамика по желанию.</p>
+                </div>
+                <div class="service-card__footer">
+                    <div class="single-photo">
+                    <img src="любимка_вольцушка.png" alt="Полировка кузова" onerror="this.src='https://via.placeholder.com/600x400?text=Полировка+кузова'">
+                </div>
+                    <a href="tel:+79041527874" class="btn btn--primary">Записаться</a>
+                </div>
+            </div>
+
+            <!-- 5. Керамическое покрытие (одна фотография) -->
+            <div class="service-card">
+                <div class="service-card__content">
+                    <i class="fas fa-gem"></i>
+                    <h3>Керамика кузова</h3>
+                    <div class="price">от 25 000 ₽</div>
+                    <p>Надёжная защита от грязи, воды, ультрафиолета. Глянец и лёгкость ухода до 3 лет.</p>
+                </div>
+                <div class="service-card__footer">
+                    <div class="single-photo">
+                        <img src="защитное_покрытие.jpg" alt="Керамическое покрытие" onerror="this.src='https://via.placeholder.com/600x400?text=Керамическое+покрытие'">
+                    </div>
+                    <a href="tel:+79041527874" class="btn btn--primary">Записаться</a>
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin: 40px 0 80px;">
+            <a href="tel:+79041527874" class="btn btn--primary btn--large">Позвонить сейчас</a>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__col">
+                <div class="logo">DarkSide</div>
+                <p>Профессиональный детейлинг центр в Иркутске. Делаем красиво и надёжно.</p>
+                <div class="footer__socials">
+                    <a href="https://t.me/ваш_ник" target="_blank"><i class="fab fa-telegram"></i></a>
+                    <a href="https://wa.me/79041527874" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="mailto:vasilijakovchuk440@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="footer__col">
+                <h4>Меню</h4>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="portfolio.html">Портфолио</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Контакты</h4>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> Иркутск, ул. Ленина 1</li>
+                    <li><i class="fas fa-phone"></i> <a href="tel:+79041527874">+7 (904) 152-78-74</a></li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:vasilijakovchuk440@gmail.com">darkside@mail.ru</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p>&copy; 2026 DarkSide. Все права защищены by рыжик</p>
+        </div>
+    </footer>
+
+    <script>
+        const burger = document.getElementById('burgerBtn');
+        const nav = document.getElementById('navMenu');
+        burger.addEventListener('click', () => {
+            burger.classList.toggle('active');
+            nav.classList.toggle('active');
+        });
+        document.querySelectorAll('.nav__link').forEach(link => {
+            link.addEventListener('click', () => {
+                burger.classList.remove('active');
+                nav.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DarkSide | Детейлинг в Иркутске</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="logo">
+                <img src="logo2.PNG" alt="DarkSide" class="logo__img">
+            </a>
+            <button class="burger" id="burgerBtn" aria-label="Меню">
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+            </button>
+            <nav class="nav" id="navMenu">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link active">Главная</a></li>
+                    <li><a href="services.html" class="nav__link">Услуги</a></li>
+                    <li><a href="portfolio.html" class="nav__link">Портфолио</a></li>
+                    <li><a href="about.html" class="nav__link">О нас</a></li>
+                </ul>
+                <!-- Единые иконки -->
+                <div class="social-icons">
+                    <a href="https://t.me/kakoi_nickname" target="_blank"><i class="fab fa-telegram"></i></a>
+                    <a href="mailto:vasilijakovchuk440@gmail.com"><i class="fas fa-envelope"></i></a>
+                    <a href="tel:+79041527874"><i class="fas fa-phone-alt"></i></a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <video class="hero__video" autoplay muted loop playsinline poster="img/poster.jpg">
+            <source src="previev1.mp4" type="video/mp4">
+        </video>
+        <div class="hero__overlay"></div>
+        <div class="container hero__container">
+            <div class="hero__content">
+                <h1 class="hero__title">
+                    Детейлинг  <br>
+                    в Иркутске
+                </h1>
+                <div class="hero__descr">
+                    <p>Мы показываем результаты работ,<br>а не картинки с машинками из интернета<br></p>
+                </div>
+                <a href="tel:+79041527874" class="btn btn--primary btn--large">
+                    <i class="fas fa-phone-alt"></i> Позвонить
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <div class="features__grid">
+                <div class="feature-card">
+                    <i class="fas fa-microscope feature-card__icon"></i>
+                    <h3>Немецкая химия</h3>
+                    <p>Koch Chemie, Menzerna — только сертифицированные составы</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-gem feature-card__icon"></i>
+                    <h3>Гарантия 1 год</h3>
+                    <p>На все виды покрытий и полировку</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-trophy feature-card__icon"></i>
+                    <h3>Опыт 8+ лет</h3>
+                    <p>Мастера с профильным образованием</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-car feature-card__icon"></i>
+                    <h3>Бесконтактная мойка</h3>
+                    <p>Щадящий уход без царапин</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="mini-gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Последние работы</h2>
+                <a href="portfolio.html" class="btn btn--outline">Смотреть всё <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="mini-gallery__grid">
+                <div class="work-card">
+                    <img src="машина_Mercedes_A45.jpg" alt="Mercedes A45">
+                    <div class="work-card__overlay">
+                        <span>Полировка + керамика</span>
+                        <h4>Mercedes A45</h4>
+                    </div>
+                </div>
+                <div class="work-card">
+                    <img src="машина_Lexus_LX_570.jpg" alt="Lexus LX 570">
+                    <div class="work-card__overlay">
+                        <span>Химчистка салона</span>
+                        <h4>Lexus LX 570</h4>
+                    </div>
+                </div>
+                <div class="work-card">
+                    <img src="машина_Kia_Optima.jpg" alt="Kia Optima">
+                    <div class="work-card__overlay">
+                        <span>Антигравийная плёнка</span>
+                        <h4>Kia Optima</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-short">
+        <div class="container about-short__container">
+            <div class="about-short__content">
+                <h2>DarkSide — это не просто мойка</h2>
+                <p>Мы — студия детейлинга полного цикла. Восстанавливаем кузов, салон, фары, наносим керамику и плёнки. Работаем с премиум-автомобилями и обычными — любовь к делу одна.</p>
+                <a href="about.html" class="btn btn--primary">Узнать о нас больше</a>
+            </div>
+            <div class="about-short__image">
+                <img src="любимка_вольцушка.png" alt="Детейлинг процесс">
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__col">
+                <div class="logo">DarkSide</div>
+                <p>Профессиональный детейлинг центр в Иркутске. Делаем красиво и надёжно.</p>
+                <div class="footer__socials">
+                    <a href="https://t.me/ваш_ник" target="_blank"><i class="fab fa-telegram"></i></a>
+                    <a href="https://wa.me/79041527874" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="mailto:vasilijakovchuk440@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="footer__col">
+                <h4>Меню</h4>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="portfolio.html">Портфолио</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Контакты</h4>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> Иркутск, ул. Ленина 1</li>
+                    <li><i class="fas fa-phone"></i> <a href="tel:+79041527874">+7 (904) 152-78-74</a></li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:vasilijakovchuk440@gmail.com">darkside@mail.ru</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p>&copy; 2026 DarkSide. Все права защищены by рыжик</p>
+        </div>
+    </footer>
+
+    <script>
+        const burger = document.getElementById('burgerBtn');
+        const nav = document.getElementById('navMenu');
+        burger.addEventListener('click', () => {
+            burger.classList.toggle('active');
+            nav.classList.toggle('active');
+        });
+        document.querySelectorAll('.nav__link').forEach(link => {
+            link.addEventListener('click', () => {
+                burger.classList.remove('active');
+                nav.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
